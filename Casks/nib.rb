@@ -1,6 +1,6 @@
 cask "nib" do
-  version "0.1.1"
-  sha256 "314925b8ed4e9762b5783f1bc1537e2046513ba92f7e0cf2ca8a8a3536d403fc"
+  version "0.1.2"
+  sha256 "7f89a36d0e14900c8658a6fb0423e247c505a9aa74b866695620f87618ae4c1e"
 
   url "https://github.com/jasp-nerd/nib/releases/download/v#{version}/Nib.zip"
   name "Nib"
